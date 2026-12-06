@@ -1,0 +1,3 @@
+-- Keep the shared local seed free of personal data and secrets.
+-- Deterministic feature fixtures belong in focused tests until the first
+-- end-to-end ordering slice defines the minimum reusable catalog fixture.

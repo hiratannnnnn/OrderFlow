@@ -1,0 +1,21 @@
+{
+  "provenance": {
+    "provider": "uber_direct",
+    "contract": "dapi.status_changed",
+    "confirmed_on": "2026-09-02",
+    "source": "https://developer.uber.com/docs/deliveries/direct/api/webhook-dapi-statuschanged",
+    "anonymization": "Official shape with synthetic UUIDs and delivery identifiers; no customer or courier data."
+  },
+  "payload": {
+    "event_id": "86000000-0000-4000-8000-000000000020",
+    "resource_href": "https://api.uber.com/v1/eats/deliveries/orders/del_contract_delivery_1",
+    "meta": {
+      "external_order_id": "85000000-0000-4000-8000-000000000020",
+      "status": "SCHEDULED",
+      "order_id": "del_contract_delivery_1",
+      "is_returning": false
+    },
+    "event_type": "dapi.status_changed",
+    "event_time": 1788307200000
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "orderflow-ordering",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.33.0",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "clean": "node e2e/support/stop-development.mjs",
+    "dev": "node e2e/support/dev-customer.mjs",
+    "dev:app": "next dev",
+    "worker:email": "node e2e/support/run-email-worker.mjs",
+    "dev:stop": "pnpm clean",
+    "build": "next build",
+    "start": "next start",
+    "lint": "biome lint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "playwright test",
+    "test:provider:stripe": "vitest run --config vitest.provider.config.ts provider-smoke/stripe.test.ts",
+    "test:provider:uber-direct": "vitest run --config vitest.provider.config.ts provider-smoke/uber-direct.test.ts",
+    "test:watch": "vitest",
+    "lint:fix": "biome lint --write .",
+    "format": "biome format --write .",
+    "format:check": "biome format .",
+    "supabase:start": "supabase start",
+    "supabase:stop": "supabase stop",
+    "db:reset": "supabase db reset",
+    "test:db": "supabase test db",
+    "verify:db": "pnpm db:reset && pnpm test:db && pnpm exec supabase db lint --local --level warning",
+    "verify": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm test:coverage && pnpm build"
+  },
+  "dependencies": {
+    "@supabase/ssr": "0.12.5",
+    "@supabase/supabase-js": "2.112.4",
+    "next": "16.3.1",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "stripe": "22.6.0",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.9",
+    "@playwright/test": "1.62.1",
+    "@types/node": "26.2.0",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.4",
+    "@vitest/coverage-v8": "4.1.11",
+    "supabase": "2.115.0",
+    "typescript": "6.0.3",
+    "vitest": "4.1.11"
+  },
+  "type": "module"
+}

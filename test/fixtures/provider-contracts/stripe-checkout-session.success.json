@@ -1,0 +1,18 @@
+{
+  "provenance": {
+    "provider": "stripe",
+    "contract": "create_checkout_session",
+    "confirmed_on": "2026-09-02",
+    "source": "https://docs.stripe.com/api/checkout/sessions/create",
+    "anonymization": "Reduced to fields consumed by the adapter; IDs and URL are synthetic test values."
+  },
+  "response": {
+    "id": "cs_test_contract_session_1",
+    "object": "checkout.session",
+    "livemode": false,
+    "mode": "payment",
+    "payment_status": "unpaid",
+    "status": "open",
+    "url": "https://checkout.stripe.com/c/pay/cs_test_contract_session_1"
+  }
+}

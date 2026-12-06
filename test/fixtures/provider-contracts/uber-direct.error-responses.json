@@ -1,0 +1,15 @@
+{
+  "provenance": {
+    "provider": "uber_direct",
+    "contract": "http_errors",
+    "confirmed_on": "2026-09-02",
+    "source": "https://developer.uber.com/docs/deliveries/changelog",
+    "secondary_source": "https://developer.uber.com/docs/deliveries/faq",
+    "anonymization": "Machine codes only; provider messages, customer IDs, and account links were removed."
+  },
+  "responses": [
+    { "status": 403, "body": { "code": "customer_blocked" } },
+    { "status": 429, "body": { "code": "customer_limited" } },
+    { "status": 500, "body": { "code": "internal_server_error" } }
+  ]
+}

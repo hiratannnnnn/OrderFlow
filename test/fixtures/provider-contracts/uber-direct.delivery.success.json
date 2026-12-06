@@ -1,0 +1,23 @@
+{
+  "provenance": {
+    "provider": "uber_direct",
+    "contract": "create_delivery",
+    "confirmed_on": "2026-09-02",
+    "source": "https://developer.uber.com/docs/deliveries/get-started",
+    "anonymization": "Reduced official response shape; contact, address, tracking URL, and real provider identifiers were removed."
+  },
+  "response": {
+    "id": "del_contract_delivery_1",
+    "quote_id": "dqt_contract_quote_1",
+    "status": "pending",
+    "complete": false,
+    "kind": "delivery",
+    "created": "2026-09-02T00:00:00.000Z",
+    "pickup_eta": "2026-09-02T00:30:00.000Z",
+    "dropoff_eta": "2026-09-02T01:00:00.000Z",
+    "fee": 850,
+    "currency": "jpy",
+    "live_mode": false,
+    "external_id": "55000000-0000-4000-8000-000000000001"
+  }
+}

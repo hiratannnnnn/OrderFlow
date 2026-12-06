@@ -1,0 +1,21 @@
+{
+  "provenance": {
+    "provider": "uber_direct",
+    "contract": "create_quote",
+    "confirmed_on": "2026-09-02",
+    "source": "https://developer.uber.com/docs/deliveries/get-started",
+    "anonymization": "Reduced official response shape with synthetic provider IDs and fixed non-production timestamps."
+  },
+  "response": {
+    "kind": "delivery_quote",
+    "id": "dqt_contract_quote_1",
+    "created": "2026-09-02T00:00:00.000Z",
+    "expires": "2026-09-02T00:15:00.000Z",
+    "fee": 850,
+    "currency": "jpy",
+    "currency_type": "JPY",
+    "dropoff_eta": "2026-09-02T01:00:00.000Z",
+    "duration": 44,
+    "pickup_duration": 18
+  }
+}
